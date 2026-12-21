@@ -2,7 +2,7 @@
 <img src="assets/banner.svg" width="100%" alt="Animesh Jadhav">
 <br/>
 <a href="https://github.com/Anime-Shhh">
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&multiline=true&width=640&height=84&lines=CS+%2B+Data+Science+%40+Rutgers+%E2%80%94+Class+of+2027;Generative+models+that+turn+music+into+osu!+beatmaps;Research%3A+vision-language+model+robustness" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&multiline=true&width=640&height=60&lines=CS+%2B+Data+Science+%40+Rutgers+%E2%80%94+Class+of+2027;Research%3A+predicting+drug%E2%80%93drug%E2%80%93gene+interactions" alt="Typing SVG" />
 </a>
 <br/>
 
@@ -18,19 +18,16 @@
 <a href="https://huggingface.co/anime-shh">
     <img src="https://img.shields.io/badge/Hugging_Face-anime--shh-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
 </a>
-<a href="https://github.com/Anime-Shhh/osu-gen/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Anime-Shhh/osu-gen?include_prereleases&style=flat-square&label=osu-gen&logo=osu&logoColor=white&color=ff66aa">
-</a>
 
 </p>
 
 * 🎓 **B.S. Computer Science & Data Science**, Rutgers University–New Brunswick, May 2027. Dean's List.
 
-* 🔬 **Undergraduate Research Assistant**, Rutgers CS (Dec 2025–present). I study where vision-language models
-  break on negation in clinical reasoning, benchmarking CLIP and BiomedCLIP on 225K+ CheXpert chest X-rays
-  under controlled negation perturbations.
+* 🔬 **Undergraduate Research Assistant**, Rutgers. I'm currently in Dr. Yu's lab, working on predicting
+  drug–drug–gene interactions in biomedicine. I've also studied where vision-language models break on negation
+  in clinical reasoning, benchmarking CLIP and BiomedCLIP on 225K+ CheXpert chest X-rays.
 
-* 🎵 **Building [osu-gen](https://github.com/Anime-Shhh/osu-gen)**, a generative model that turns any song into
+* 🛠️ **Building [osu-gen](https://github.com/Anime-Shhh/osu-gen)**, a generative model that turns any song into
   a playable osu! beatmap. It is a three-stage cascade (beat-grid prediction → masked discrete diffusion for
   rhythm → rectified flow for placement, 116M parameters) trained from scratch on ~130K ranked charts on Rutgers'
   Amarel GPU cluster. On held-out charts it hits a requested star rating within 0.06★ on average; two human
@@ -50,7 +47,8 @@
 <tr><th colspan="3">Machine Learning & Research</th></tr>
 <tr><th width="34%">Project</th><th width="30%">Usage</th><th width="36%">Tech / Links</th></tr>
 <tr><td><a href="https://github.com/Anime-Shhh/osu-gen"><b>osu-gen</b></a><br/><sub>Any song → playable osu! beatmap</sub></td><td><a href="https://huggingface.co/anime-shh/osu-beatmap-generator-v3"><img alt="Model downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAnime-Shhh%2FAnime-Shhh%2Fmain%2Fdata%2Fbadges%2Fhf-downloads.json&style=flat-square&logo=huggingface&logoColor=white"/></a> <a href="https://github.com/Anime-Shhh/osu-gen/releases"><img alt="App downloads" src="https://img.shields.io/github/downloads/Anime-Shhh/osu-gen/total?style=flat-square&label=app%20downloads&logo=windows&logoColor=white&color=7c3aed&labelColor=black"/></a> <img alt="Clones" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAnime-Shhh%2FAnime-Shhh%2Fmain%2Fdata%2Fbadges%2Fosu-gen-clones.json&style=flat-square&logo=git&logoColor=white"/></td><td><img src="https://img.shields.io/badge/PyTorch-black?style=flat-square&logo=pytorch"> <img src="https://img.shields.io/badge/Diffusion-black?style=flat-square"> <img src="https://img.shields.io/badge/CUDA-black?style=flat-square&logo=nvidia"> <img src="https://img.shields.io/badge/Slurm-black?style=flat-square"> <img src="https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi"> <a href="https://huggingface.co/anime-shh/osu-beatmap-generator-v3"><img src="https://img.shields.io/badge/Weights-black?style=flat-square&logo=huggingface"></a> <a href="https://colab.research.google.com/github/Anime-Shhh/osu-gen/blob/main/notebooks/osu-gen-colab.ipynb"><img src="https://img.shields.io/badge/Colab-black?style=flat-square&logo=googlecolab"></a></td></tr>
-<tr><td><b>VLM negation robustness</b><br/><sub>Research · Rutgers CS · in progress</sub></td><td><img src="https://img.shields.io/badge/CheXpert-225K%2B_images-7c3aed?style=flat-square&labelColor=black"></td><td><img src="https://img.shields.io/badge/PyTorch-black?style=flat-square&logo=pytorch"> <img src="https://img.shields.io/badge/CLIP-black?style=flat-square"> <img src="https://img.shields.io/badge/BiomedCLIP-black?style=flat-square"> <img src="https://img.shields.io/badge/Medical_imaging-black?style=flat-square"></td></tr>
+<tr><td><b>Drug–drug–gene interactions</b><br/><sub>Research · Dr. Yu's lab, Rutgers · current</sub></td><td><img src="https://img.shields.io/badge/Biomedicine-interaction_prediction-7c3aed?style=flat-square&labelColor=black"></td><td><img src="https://img.shields.io/badge/PyTorch-black?style=flat-square&logo=pytorch"> <img src="https://img.shields.io/badge/Biomedical_AI-black?style=flat-square"></td></tr>
+<tr><td><b>VLM negation robustness</b><br/><sub>Research · Rutgers CS</sub></td><td><img src="https://img.shields.io/badge/CheXpert-225K%2B_images-7c3aed?style=flat-square&labelColor=black"></td><td><img src="https://img.shields.io/badge/PyTorch-black?style=flat-square&logo=pytorch"> <img src="https://img.shields.io/badge/CLIP-black?style=flat-square"> <img src="https://img.shields.io/badge/BiomedCLIP-black?style=flat-square"> <img src="https://img.shields.io/badge/Medical_imaging-black?style=flat-square"></td></tr>
 <tr><td><a href="https://github.com/Anime-Shhh/AI-Web-Scraper"><b>AI Web Scraper</b></a><br/><sub>Scrape any site, then ask questions about it with a local LLM</sub></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Anime-Shhh/AI-Web-Scraper?style=flat-square&color=7c3aed&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/Ollama-black?style=flat-square&logo=ollama"> <img src="https://img.shields.io/badge/Selenium-black?style=flat-square&logo=selenium"> <img src="https://img.shields.io/badge/Streamlit-black?style=flat-square&logo=streamlit"></td></tr>
 </table>
 
