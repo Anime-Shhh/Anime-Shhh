@@ -1,7 +1,7 @@
 {
  "huggingface": {
-  "downloads_30d": 41,
-  "downloads_all_time": 41,
+  "downloads_30d": 42,
+  "downloads_all_time": 42,
   "model": "anime-shh/osu-beatmap-generator-v3"
  },
  "repos": {
@@ -372,5 +372,5 @@
    "views_total": 9
   }
  },
- "updated": "2026-12-24T14:55Z"
+ "updated": "2026-12-25T14:52Z"
 }
